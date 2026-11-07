@@ -1,0 +1,17 @@
+{
+  "error": {
+    "code": "quote_stale",
+    "message": "Prices or availability changed. Review your updated total.",
+    "correlationId": "c0ffee00-0000-4000-8000-000000000001",
+    "details": {
+      "currentQuoteId": "q_01J9",
+      "changes": [
+        {
+          "kind": "price_changed",
+          "variantId": "var_polish_100",
+          "message": "Price is now ₹319."
+        }
+      ]
+    }
+  }
+}

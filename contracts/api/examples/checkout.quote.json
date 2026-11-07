@@ -1,0 +1,39 @@
+{
+  "id": "q_01J9",
+  "version": 1,
+  "expiresAt": "2026-10-02T10:15:00Z",
+  "cartVersion": 8,
+  "subtotal": {
+    "amountMinor": 59900,
+    "currency": "INR"
+  },
+  "discount": {
+    "amountMinor": 0,
+    "currency": "INR"
+  },
+  "shipping": {
+    "amountMinor": 4000,
+    "currency": "INR"
+  },
+  "tax": {
+    "amountMinor": 0,
+    "currency": "INR"
+  },
+  "total": {
+    "amountMinor": 63900,
+    "currency": "INR"
+  },
+  "amountDueNow": {
+    "amountMinor": 63900,
+    "currency": "INR"
+  },
+  "amountDueOnDelivery": {
+    "amountMinor": 0,
+    "currency": "INR"
+  },
+  "availablePaymentMethods": [
+    "upi",
+    "card"
+  ],
+  "changes": []
+}

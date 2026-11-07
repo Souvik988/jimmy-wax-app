@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "channel": "app",
+  "enabled": true,
+  "release": {"number": 101, "label": "Local contract fixture", "publishedAt": "2026-10-10T10:00:00Z"},
+  "tokens": {"color":{"roles":{"accent.primary":"#E2B54E","bg.base":"#062E73"}},"radius":{"card":24}},
+  "navigation": {
+    "schemaVersion": 1,
+    "bottomTabs": [
+      {"key":"home","label":"Home","icon":"home","visible":true,"action":{"type":"screen","screen":"home"}},
+      {"key":"cart","label":"Cart","icon":"bag","visible":true,"action":{"type":"screen","screen":"cart"}},
+      {"key":"profile","label":"Profile","icon":"user","visible":true,"action":{"type":"screen","screen":"profile"}}
+    ],
+    "profileMenu":[{"id":"help-link","label":"Care help","icon":"help","section":"help","action":{"type":"screen","screen":"help"}}]
+  },
+  "chrome": {
+    "schemaVersion":1,
+    "header":{"showDeliverTo":false,"searchPlaceholder":"Find your care ritual"},
+    "splash":{"wordmark":true},
+    "help":{"faqGroupId":"care-help","supportEmail":"help@example.com"},
+    "slots":{"category.browse_hero":{"mediaId":"00000000-0000-4000-8000-000000000001"}}
+  },
+  "pages": {
+    "home": {"blocks":[
+      {"id":"announce-01","type":"app.announcement_bar","visible":true,"props":{"text":"Care made simple. Delivery estimate: 3–5 business days.","tone":"info","dismissible":true,"action":{"type":"screen","screen":"categories"}}},
+      {"id":"hero-0001","type":"app.hero_carousel","visible":true,"props":{"slides":[{"id":"slide-0001","image":{"mediaId":"00000000-0000-4000-8000-000000000001","focal":{"x":0.75,"y":0.25},"alt":"Leather care ritual"},"headline":"The care your shoes deserve","subhead":"A little care. A lasting impression.","textInImage":false,"action":{"type":"screen","screen":"categories"},"a11yLabel":"Discover leather care"}],"aspectRatio":"3:2","autoplay":{"enabled":false,"intervalMs":5000},"dots":true}},
+      {"id":"cats-0001","type":"app.category_shortcuts","visible":true,"props":{"items":[{"id":"cat-0001","icon":{"mediaId":"00000000-0000-4000-8000-000000000001"},"label":"Polish","action":{"type":"category","categoryId":"leather-polish"}}],"ringStyle":"gold_ring"}},
+      {"id":"rail-0001","type":"app.product_rail","visible":true,"props":{"title":"Studio favourites","source":{"kind":"manual","productIds":["twinkle-shine-leather-polish"]},"limit":4,"card":"standard","seeAll":{"type":"screen","screen":"categories"}},"resolved":{"productIds":["twinkle-shine-leather-polish","polish-cloth-kit"]}},
+      {"id":"benefit-01","type":"app.benefits_row","visible":true,"props":{"title":"Why Jimmy Wax","items":[{"id":"benefit-02","image":{"mediaId":"00000000-0000-4000-8000-000000000001"},"label":"Premium shine"}]}},
+      {"id":"review-001","type":"app.testimonials","visible":true,"props":{"mode":"curated","testimonialIds":["00000000-0000-4000-8000-000000000101"],"limit":4,"heroImage":{"mediaId":"00000000-0000-4000-8000-000000000002"}}},
+      {"id":"ritual-001","type":"app.care_ritual","visible":true,"props":{"guideId":"care-ritual","cta":{"type":"screen","screen":"care_guide"},"secondaryCta":{"type":"screen","screen":"categories"}}},
+      {"id":"promos-001","type":"app.promo_cards","visible":true,"props":{"cards":[{"id":"promo-0001","image":{"mediaId":"00000000-0000-4000-8000-000000000001"},"headline":"Care for every step","ctaLabel":"Explore care","action":{"type":"screen","screen":"categories"}}]}},
+      {"id":"banner-001","type":"app.banner","visible":true,"props":{"image":{"mediaId":"00000000-0000-4000-8000-000000000001","decorative":true},"action":{"type":"url","url":"https://example.com/care"},"aspectRatio":"16:9","radius":"card"}},
+      {"id":"story-0001","type":"app.rich_text","visible":true,"style":{"padding":"md","background":{"token":"bg.raised"},"radius":"card","align":"start","divider":true,"anchorId":"care-story"},"props":{"markdown":"## A little care\nBring back the shine with a considered leather care ritual."}},
+      {"id":"faq-00001","type":"app.faq","visible":true,"props":{"groupId":"care-help"}},
+      {"id":"trust-001","type":"app.trust_strip","visible":true,"props":{"items":[{"id":"trust-01","icon":"shield","label":"Secure checkout"},{"id":"trust-02","icon":"truck","label":"Tracked delivery"},{"id":"trust-03","icon":"support","label":"Care support"}]}},
+      {"id":"space-001","type":"app.spacer","visible":true,"props":{"height":24}}
+    ]},
+    "category":{"blocks":[{"id":"cat-copy-1","type":"app.rich_text","visible":true,"props":{"markdown":"Find the care for your shoes."}}]},
+    "product":{"nativeSections":[{"key":"gallery","visible":true},{"key":"description","visible":false},{"key":"reviews","visible":true},{"key":"related","visible":true}],"blocks":[{"id":"pdp-faq-1","type":"app.faq","visible":true,"props":{"groupId":"care-help"}}]},
+    "cart":{"blocks":[{"id":"cart-copy1","type":"app.rich_text","visible":true,"props":{"markdown":"A little care travels a long way."}}]}
+  },
+  "media": {
+    "00000000-0000-4000-8000-000000000001":{"kind":"image","url":"/v1/media/fixture/hero.jpg","alt":"Jimmy Wax leather care","bundledKey":"assets/runtime/banners/jimmy_wax_home_hero_restore_protect_shine_v01.jpg"},
+    "00000000-0000-4000-8000-000000000002":{"kind":"image","url":"/v1/media/fixture/testimonials.webp","alt":"What customers say","bundledKey":"assets/runtime/testimonials/jimmy_wax_testimonial_hero.webp"},
+    "00000000-0000-4000-8000-000000000003":{"kind":"image","url":"/v1/media/fixture/avatar.png","alt":"Sample customer portrait","bundledKey":"assets/runtime/testimonials/08_avatar_1.png"}
+  },
+  "content": {
+    "testimonials":{"00000000-0000-4000-8000-000000000101":{"id":"00000000-0000-4000-8000-000000000101","name":"Sample customer","city":"Kolkata","quote":"Care made simple.","rating":5,"source":"owner_supplied","avatarMediaId":"00000000-0000-4000-8000-000000000003","status":"active"}},
+    "careGuides":{"care-ritual":{"id":"care-ritual","title":"The care ritual","intro":"Three small steps.","steps":[{"label":"Clean","title":"Clean the surface","body":"Brush away dust gently.","image":{"mediaId":"00000000-0000-4000-8000-000000000001"}},{"label":"Apply","title":"Apply evenly","body":"Use a small amount.","image":{"mediaId":"00000000-0000-4000-8000-000000000001"}},{"label":"Buff","title":"Bring back the shine","body":"Finish with a clean cloth.","image":{"mediaId":"00000000-0000-4000-8000-000000000001"}}]}},
+    "faqGroups":{"care-help":{"id":"care-help","title":"Care questions","items":[{"question":"How do I use the polish?","answer":"Clean, apply a little polish, and buff gently."}]}},
+    "announcements":[{"id":"delivery-note","text":"Delivery estimate: 3–5 business days."}]
+  },
+  "generatedAt":"2026-10-10T10:00:00Z"
+}

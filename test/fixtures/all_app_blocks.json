@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "channel": "app",
+  "enabled": true,
+  "release": {"number": 42, "label": "All native app blocks"},
+  "tokens": {},
+  "navigation": {},
+  "chrome": {},
+  "pages": {
+    "home": {
+      "blocks": [
+        {"id":"all-hero","type":"app.hero_carousel","visible":true,"props":{"slides":[{"id":"slide-first","image":{"mediaId":"photo"},"headline":"A lasting shine","subhead":"Care for every step","textInImage":false,"action":{"type":"screen","screen":"categories"},"a11yLabel":"Explore shoe care"},{"id":"slide-second","image":{"mediaId":"photo"},"headline":"Your daily ritual","textInImage":false,"action":{"type":"screen","screen":"care_guide"},"a11yLabel":"Open the care guide"}],"dots":true,"autoplay":{"enabled":false,"intervalMs":5000},"aspectRatio":"3:2"}},
+        {"id":"all-shortcuts","type":"app.category_shortcuts","visible":true,"props":{"items":[{"id":"cat-polish","label":"Polish","icon":{"mediaId":"photo"},"action":{"type":"category","categoryId":"leather-polish"}},{"id":"cat-kits","label":"Care Kits","icon":{"mediaId":"photo"},"action":{"type":"category","categoryId":"cleaning-kit"}},{"id":"cat-tools","label":"Accessories","icon":{"mediaId":"photo"},"action":{"type":"screen","screen":"categories"}}],"ringStyle":"gold_ring"}},
+        {"id":"all-rail","type":"app.product_rail","visible":true,"props":{"title":"Published picks","source":{"kind":"manual","productIds":["twinkle-shine-leather-polish","polish-cloth-kit"]},"limit":2,"card":"standard","seeAll":{"type":"screen","screen":"categories"}},"resolved":{"productIds":["twinkle-shine-leather-polish","polish-cloth-kit"]}},
+        {"id":"all-benefits","type":"app.benefits_row","visible":true,"props":{"title":"Why Jimmy Wax","items":[{"id":"benefit-shine","image":{"mediaId":"photo"},"label":"Premium shine"},{"id":"benefit-care","image":{"mediaId":"photo"},"label":"Easy application"},{"id":"benefit-buff","image":{"mediaId":"photo"},"label":"Finish with a cloth"}]}},
+        {"id":"all-stories","type":"app.testimonials","visible":true,"props":{"mode":"curated","testimonialIds":["review-first"],"limit":4,"heroImage":{"mediaId":"testimonial-hero"}}},
+        {"id":"all-care","type":"app.care_ritual","visible":true,"props":{"guideId":"care-ritual","cta":{"type":"screen","screen":"care_guide"},"secondaryCta":{"type":"screen","screen":"categories"}}},
+        {"id":"all-promo","type":"app.promo_cards","visible":true,"props":{"cards":[{"id":"promo-first","image":{"mediaId":"photo"},"headline":"A thoughtful care pairing","ctaLabel":"Explore care","action":{"type":"product","productId":"polish-cloth-kit"}}]}},
+        {"id":"all-announcement","type":"app.announcement_bar","visible":true,"props":{"text":"A published studio announcement","tone":"promo","dismissible":true,"action":{"type":"screen","screen":"categories"}}},
+        {"id":"all-banner","type":"app.banner","visible":true,"props":{"image":{"mediaId":"photo","alt":"Jimmy Wax shoe care"},"action":{"type":"screen","screen":"categories"},"aspectRatio":"16:9","radius":"card"}},
+        {"id":"all-rich","type":"app.rich_text","visible":true,"props":{"markdown":"## Care that lasts\nChoose **the right care** for your leather.\n- Apply gently\n- Buff with a clean cloth\n[Learn more](https://example.com/care)"}},
+        {"id":"all-faq","type":"app.faq","visible":true,"props":{"groupId":"shoe-care"}},
+        {"id":"all-trust","type":"app.trust_strip","visible":true,"props":{"items":[{"id":"trust-truck","icon":"truck","label":"Delivery information"},{"id":"trust-lock","icon":"lock","label":"Secure checkout"},{"id":"trust-heart","icon":"heart","label":"Care made simple"}]}},
+        {"id":"all-spacer","type":"app.spacer","visible":true,"props":{"height":24}}
+      ]
+    }
+  },
+  "media": {
+    "photo":{"kind":"image","url":"/v1/media/fixture.webp","alt":"Jimmy Wax leather care","bundledKey":"assets/runtime/products/twinkle_shine_polish_and_brown_shoe_v01.jpg"},
+    "testimonial-hero":{"kind":"image","url":"/v1/media/fixture-hero.webp","alt":"What customers say","bundledKey":"assets/runtime/testimonials/jimmy_wax_testimonial_hero.webp"},
+    "avatar":{"kind":"image","url":"/v1/media/fixture-avatar.png","alt":"Customer portrait","bundledKey":"assets/runtime/testimonials/08_avatar_1.png"}
+  },
+  "content": {
+    "testimonials":{"review-first":{"id":"review-first","name":"Fixture customer","city":"Kolkata","quote":"A helpful addition to my shoe-care routine.","rating":5,"source":"owner_supplied","avatarMediaId":"avatar"}},
+    "careGuides":{"care-ritual":{"id":"care-ritual","title":"The care ritual","intro":"Three simple steps.","steps":[{"label":"Clean","title":"Start with a clean slate.","body":"Brush away dust and wipe gently.","image":{"mediaId":"photo"}},{"label":"Apply","title":"Use a small amount.","body":"Follow the directions on the product pack.","image":{"mediaId":"photo"}}]}},
+    "faqGroups":{"shoe-care":{"id":"shoe-care","title":"Care questions","items":[{"q":"How do I begin?","aMd":"Start with a **clean, dry cloth** and follow the directions on pack."}]}},
+    "announcements":[]
+  },
+  "generatedAt":"2026-10-10T12:00:00+05:30"
+}

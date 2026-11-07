@@ -1,0 +1,38 @@
+{
+  "cart": {
+    "id": "crt_1",
+    "version": 8,
+    "lines": [
+      {
+        "id": "cl_1",
+        "productId": "prd_polish",
+        "variantId": "var_polish_100",
+        "quantity": 2,
+        "unitPrice": {
+          "amountMinor": 29950,
+          "currency": "INR"
+        },
+        "lineTotal": {
+          "amountMinor": 59900,
+          "currency": "INR"
+        },
+        "state": "quantity_reduced",
+        "productName": "Twinkle Shine Leather Polish",
+        "variantLabel": "100 ml"
+      }
+    ],
+    "subtotal": {
+      "amountMinor": 59900,
+      "currency": "INR"
+    },
+    "coupon": null
+  },
+  "conflicts": [
+    {
+      "variantId": "var_polish_100",
+      "reason": "quantity_capped",
+      "requested": 4,
+      "granted": 2
+    }
+  ]
+}

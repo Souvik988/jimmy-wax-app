@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "payment_pending",
+    "message": "A payment for this order is still being confirmed.",
+    "correlationId": "c0ffee00-0000-4000-8000-000000000001"
+  }
+}

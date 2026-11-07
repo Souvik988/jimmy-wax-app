@@ -1,0 +1,70 @@
+{
+  "id": "ord_1",
+  "number": "JW-100045",
+  "status": "shipped",
+  "paymentStatus": "paid",
+  "placedAt": "2026-10-02T09:31:00Z",
+  "paymentMethod": "card",
+  "lines": [
+    {
+      "id": "ol_1",
+      "productId": "prd_polish",
+      "variantId": "var_polish_100",
+      "productName": "Twinkle Shine Leather Polish",
+      "variantLabel": "100 ml",
+      "quantity": 2,
+      "unitPrice": {
+        "amountMinor": 29950,
+        "currency": "INR"
+      },
+      "lineTotal": {
+        "amountMinor": 59900,
+        "currency": "INR"
+      }
+    }
+  ],
+  "shippingAddress": {
+    "id": "adr_1",
+    "recipientName": "Asha Rao",
+    "phone": "9876543210",
+    "line1": "12 MG Road",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pinCode": "560001",
+    "country": "IN"
+  },
+  "subtotal": {
+    "amountMinor": 59900,
+    "currency": "INR"
+  },
+  "discount": {
+    "amountMinor": 0,
+    "currency": "INR"
+  },
+  "shipping": {
+    "amountMinor": 4000,
+    "currency": "INR"
+  },
+  "tax": {
+    "amountMinor": 0,
+    "currency": "INR"
+  },
+  "total": {
+    "amountMinor": 63900,
+    "currency": "INR"
+  },
+  "shipmentEvents": [
+    {
+      "id": "se_1",
+      "status": "shipped",
+      "occurredAt": "2026-10-03T08:00:00Z",
+      "carrier": "Example Courier",
+      "location": "Bengaluru hub",
+      "trackingUrl": null
+    }
+  ],
+  "permittedActions": [
+    "reorder",
+    "download_invoice"
+  ]
+}

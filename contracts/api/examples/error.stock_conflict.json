@@ -1,0 +1,11 @@
+{
+  "error": {
+    "code": "stock_conflict",
+    "message": "Only 2 left of Twinkle Shine Leather Polish.",
+    "correlationId": "c0ffee00-0000-4000-8000-000000000001",
+    "details": {
+      "variantId": "var_polish_100",
+      "available": 2
+    }
+  }
+}

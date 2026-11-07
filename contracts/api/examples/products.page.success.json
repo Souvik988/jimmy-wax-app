@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "prd_polish",
+      "name": "Twinkle Shine Leather Polish",
+      "subtitle": "100 ml · Premium finish",
+      "categoryId": "polish",
+      "description": null,
+      "keyBenefits": [
+        "Restores colour",
+        "Protective shine"
+      ],
+      "suitableSurfaces": "Smooth leather",
+      "howToUse": [
+        "Clean",
+        "Apply with sponge",
+        "Buff with cloth"
+      ],
+      "boxContents": null,
+      "variants": [
+        {
+          "id": "var_polish_100",
+          "sku": "TS-LP-100",
+          "label": "100 ml",
+          "price": {
+            "amountMinor": 29950,
+            "currency": "INR"
+          },
+          "compareAtPrice": {
+            "amountMinor": 39900,
+            "currency": "INR"
+          },
+          "availability": "in_stock",
+          "maxPerOrder": 10
+        }
+      ],
+      "media": [
+        {
+          "id": "med_1",
+          "url": "https://cdn.example.invalid/p/polish-1.jpg",
+          "alt": "Twinkle Shine polish bottle beside a brown leather shoe",
+          "position": 0
+        }
+      ],
+      "rating": {
+        "average": 4.6,
+        "count": 38
+      }
+    }
+  ],
+  "page": {
+    "nextCursor": "eyJvIjoyMH0"
+  }
+}

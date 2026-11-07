@@ -1,0 +1,8 @@
+extends:
+  - recommended
+rules:
+  operation-summary: off          # operationId + description carry intent
+  operation-4xx-response: off     # public catalog reads document 429 only where relevant
+  no-server-example.com: off      # placeholder staging origin is intentional
+  no-unused-components: warn
+  security-defined: warn

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "session_expired",
+    "message": "Your session has expired. Please sign in again.",
+    "correlationId": "c0ffee00-0000-4000-8000-000000000001"
+  }
+}
